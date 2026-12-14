@@ -1,0 +1,7 @@
+,NSL-KDD,CICIDS2017
+Features at start,121.0,63.0
+After Stage 1 (relevance),41.0,60.0
+After Stage 2 (redundancy),34.0,31.0
+After Stage 3 (refinement) = final,30.0,20.0
+Reduction (%),75.2,68.3
+Selection time (s),30.5,26.2

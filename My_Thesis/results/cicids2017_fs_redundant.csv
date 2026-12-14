@@ -1,0 +1,30 @@
+removed feature,kept feature (higher MI),|r|
+Packet Length Mean,Average Packet Size,0.998
+Packet Length Variance,Average Packet Size,0.932
+Packet Length Std,Average Packet Size,0.93
+Subflow Fwd Bytes,Total Length of Fwd Packets,1.0
+Total Length of Bwd Packets,Average Packet Size,0.903
+Subflow Bwd Bytes,Average Packet Size,0.903
+Bwd Packet Length Mean,Average Packet Size,0.917
+Bwd Packet Length Max,Average Packet Size,0.913
+Fwd Packet Length Max,Total Length of Fwd Packets,0.977
+Max Packet Length,Average Packet Size,0.973
+Fwd Packet Length Mean,Total Length of Fwd Packets,0.934
+Flow Duration,Flow IAT Max,0.995
+Fwd IAT Total,Fwd IAT Max,0.998
+Fwd IAT Mean,Fwd IAT Max,0.997
+Fwd Packets/s,Flow IAT Max,0.979
+Flow Packets/s,Flow IAT Max,0.985
+Flow IAT Mean,Flow IAT Max,0.99
+Fwd IAT Std,Fwd IAT Max,0.921
+Total Backward Packets,Bwd Header Length,0.908
+Total Fwd Packets,Fwd Header Length,0.947
+Bwd IAT Total,Bwd IAT Max,0.998
+Bwd IAT Mean,Bwd IAT Max,0.997
+Bwd IAT Std,Bwd IAT Max,0.929
+Idle Mean,Idle Max,1.0
+Idle Min,Idle Max,0.999
+Fwd Packet Length Min,Min Packet Length,0.981
+Active Mean,Idle Max,0.909
+Active Min,Idle Max,0.913
+Active Max,Idle Max,0.901

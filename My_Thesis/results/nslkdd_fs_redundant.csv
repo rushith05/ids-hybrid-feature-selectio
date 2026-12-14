@@ -1,0 +1,8 @@
+removed feature,kept feature (higher MI),|r|
+serror_rate,dst_host_serror_rate,0.979
+dst_host_srv_serror_rate,dst_host_serror_rate,0.984
+flag_S0,dst_host_serror_rate,0.975
+srv_serror_rate,dst_host_serror_rate,0.977
+dst_host_srv_rerror_rate,dst_host_rerror_rate,0.925
+rerror_rate,dst_host_rerror_rate,0.928
+srv_rerror_rate,dst_host_rerror_rate,0.919
